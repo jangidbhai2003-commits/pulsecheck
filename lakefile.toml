@@ -1,0 +1,10 @@
+name = "pulsecheck"
+version = "0.1.0"
+defaultTargets = ["Pulse", "pulsecheck"]
+
+[[lean_lib]]
+name = "Pulse"
+
+[[lean_exe]]
+name = "pulsecheck"
+root = "Main"
