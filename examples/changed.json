@@ -1,0 +1,7 @@
+{
+  "fallback": "normal",
+  "rules": [
+    {"lo": 851, "hi": 1001, "level": "alarm"},
+    {"lo": 700, "hi": 1001, "level": "warn"}
+  ]
+}
